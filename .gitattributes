@@ -1,2 +1,3 @@
 *.yolk binary
 version.txt text eol=lf
+*.apk binary
